@@ -1,0 +1,201 @@
+id,prompt,category,funny
+1,Last player who went hiking,outdoors,false
+2,Player with the longest beard,appearance,false
+3,Shortest player at the table,appearance,false
+4,Most recent birthday,life events,false
+5,Last player who cooked a meal,food,false
+6,Player who traveled farthest to get here,travel,false
+7,Last player who watched a movie,entertainment,false
+8,Player wearing the most colors,appearance,false
+9,Last player who lost a game,gaming,false
+10,Player who woke up earliest today,daily life,false
+11,Last player who ate pizza,food,false
+12,Player with the longest hair,appearance,false
+13,Last person who visited a museum,culture,false
+14,Player who most recently bought something online,daily life,false
+15,Last player who read a book,culture,false
+16,Player whose name comes first alphabetically,names,false
+17,Last player who sang out loud,music,false
+18,Player with the most steps today,daily life,false
+19,Last player who took a photo,daily life,false
+20,Player who most recently visited a foreign country,travel,false
+21,Last player who had a haircut,appearance,false
+22,Player who most recently stayed up past midnight,daily life,false
+23,Last player who ate breakfast,food,false
+24,Player who traveled the longest distance this year,travel,false
+25,Last player who cried at a movie,entertainment,false
+26,Player who most recently rode a bike,outdoors,false
+27,Last player who made someone laugh,social,false
+28,Player who owns the most board games,gaming,false
+29,Last player who drank coffee,food,false
+30,Player with the most siblings,family,false
+31,Last player who tried a new restaurant,food,false
+32,Player who most recently changed jobs,life events,false
+33,Last player who went swimming,outdoors,false
+34,Player with the oldest item in their pocket or bag,daily life,false
+35,Last player who played a sport,outdoors,false
+36,Player who most recently moved home,life events,false
+37,Last player who got a gift,social,false
+38,Player with the most unread messages,daily life,false
+39,Last player who baked something,food,false
+40,Player whose birthday is coming up soonest,life events,false
+41,Last player who attended a concert,music,false
+42,Player who most recently stayed in a hotel,travel,false
+43,Last player who fixed something broken,daily life,false
+44,Player with the most apps on their phone,daily life,false
+45,Last player who went to a party,social,false
+46,Player who woke up latest today,daily life,false
+47,Last player who learned something new,culture,false
+48,Player who has played this game the most times,gaming,false
+49,Last player who made a mistake and admitted it,social,false
+50,Player with the most plants at home,home,false
+51,Last player who painted or drew something,culture,false
+52,Player who most recently got rained on,outdoors,false
+53,Last player who ordered food delivery,food,false
+54,Player with the most pets,family,false
+55,Last player who played a video game,gaming,false
+56,Player who most recently cried from laughing,social,false
+57,Last player who climbed stairs instead of taking the elevator,daily life,false
+58,Player whose shoe size is largest,appearance,false
+59,Last player who sent a handwritten note,social,false
+60,Player who most recently visited a beach,outdoors,false
+61,Last player who overslept,daily life,false
+62,Player with the most keys on their keychain,daily life,false
+63,Last player who hugged someone,social,false
+64,Player who most recently bought flowers,social,false
+65,Last player who got lost,travel,false
+66,Player who has the most photos on their phone,daily life,false
+67,Last player who whistled,music,false
+68,Player who most recently visited their grandparents,family,false
+69,Last player who donated something,social,false
+70,Player with the earliest alarm set for tomorrow,daily life,false
+71,Last player who played a card game,gaming,false
+72,Player who most recently went to a wedding,life events,false
+73,Last player who burned food while cooking,food,false
+74,Player who lives farthest from here,travel,false
+75,Last player who went to a farmer's market,food,false
+76,Player with the most tabs open in their browser,daily life,false
+77,Last player who got a compliment,social,false
+78,Player who most recently ran,outdoors,false
+79,Last player who changed a light bulb,home,false
+80,Player with the most items in their fridge,home,false
+81,Last player who stayed somewhere with no Wi-Fi,travel,false
+82,Player who most recently had a nightmare,daily life,false
+83,Last player who argued about something and was wrong,social,false
+84,Player who watched the most episodes of a show this week,entertainment,false
+85,Last player who helped a stranger,social,false
+86,Player with the fewest social media accounts,daily life,false
+87,Last player who tried to fix something with tape,home,false
+88,Player who most recently visited a library,culture,false
+89,Last player who bought a book,culture,false
+90,Player who most recently got a parking ticket,daily life,false
+91,Last player who tried a food they had never eaten before,food,false
+92,Player with the most board game losses this month,gaming,false
+93,Last player who made a phone call (not a message),daily life,false
+94,Player who most recently changed their mind about something,social,false
+95,Last player who sat on the floor,daily life,false
+96,Player who most recently took public transport,travel,false
+97,Last player who went to bed after 2am,daily life,false
+98,Player with the most stickers on their laptop or notebook,home,false
+99,Last player who got surprised,social,false
+100,Player who would win in a staring contest — everyone stares and last one to blink goes first,social,false
+101,Last player who talked to themselves and got caught,chaos,true
+102,Player who most recently Googled something embarrassing,chaos,true
+103,Last player who tripped over nothing,chaos,true
+104,Player who most recently sent a message to the wrong person,chaos,true
+105,Last player who laughed at their own joke before finishing it,chaos,true
+106,Player who most recently forgot why they walked into a room,chaos,true
+107,Last player who waved back at someone who wasn't waving at them,chaos,true
+108,Player who most recently said 'you too' when told to enjoy their meal,chaos,true
+109,Last player who called a teacher 'mom' or 'dad',chaos,true
+110,Player with the most expired items in their bag right now,chaos,true
+111,Last player who confidently walked in the wrong direction and kept going anyway,chaos,true
+112,Player who most recently dropped their phone on their face in bed,chaos,true
+113,Last player who replied 'I'm on my way' while still at home,chaos,true
+114,Player who pushed a 'pull' door the hardest before reading the sign,chaos,true
+115,Last player who auto-corrected into something mortifying,chaos,true
+116,Player who most recently fell asleep somewhere weird,chaos,true
+117,Last player who tried to unlock someone else's car by mistake,chaos,true
+118,Player who most recently talked during a movie they'd already seen,chaos,true
+119,Last player who Googled a word they definitely should know,chaos,true
+120,Player who most recently walked into a glass door or window,chaos,true
+121,Last player who accidentally liked an old photo while stalking someone's profile,chaos,true
+122,Player who most recently set an alarm and slept through it anyway,chaos,true
+123,Last player who forgot a name mid-introduction,chaos,true
+124,Player who most recently said goodbye and then walked the same direction as the other person,chaos,true
+125,Last player who tried to pay with an empty card,chaos,true
+126,Player who most recently wore something inside out all day without noticing,chaos,true
+127,Last player who yelled at a buffering screen,chaos,true
+128,Player who most recently ordered the wrong thing and ate it anyway out of shame,chaos,true
+129,Last player who gave extremely confident directions that were completely wrong,chaos,true
+130,Player who most recently searched for their phone while it was in their hand,chaos,true
+131,Last player who started a story and completely forgot the point,chaos,true
+132,Player who most recently rehearsed an argument in the shower,chaos,true
+133,Last player who apologized to furniture they bumped into,chaos,true
+134,Player who most recently binge-watched something they weren't even enjoying,entertainment,true
+135,Last player who put the milk in the cabinet and the cereal in the fridge,chaos,true
+136,Player who most recently stress-ate something from the back of the fridge,food,true
+137,Last player who confidently answered a question and was spectacularly wrong,chaos,true
+138,Player who most recently fell asleep during a movie they chose,entertainment,true
+139,Last player who read a whole page and absorbed absolutely nothing,chaos,true
+140,Player who most recently had a full conversation and couldn't remember a word of it,chaos,true
+141,Last player who bought something 'on sale' they didn't need and called it saving money,chaos,true
+142,Player who most recently looked for something while someone else found it immediately,chaos,true
+143,Last player who asked 'what are we watching?' and then stared at their phone the whole time,entertainment,true
+144,Player who most recently rage-quit a game and immediately asked for a rematch,gaming,true
+145,Last player who said 'one more game' and meant it the least,gaming,true
+146,Player who most recently blamed their bad play on game balance,gaming,true
+147,Last player who offered to teach the rules and then got them wrong,gaming,true
+148,Player who has the most house rules memorized that nobody else agreed to,gaming,true
+149,Last player who went all-in on a strategy and never recovered,gaming,true
+150,Player who most recently asked 'wait whose turn is it?' when it was obviously theirs,gaming,true
+151,Last player who pretended to understand the rules and hoped for the best,gaming,true
+152,Player who most recently made a confident move and immediately regretted it,gaming,true
+153,Last player who kept score wrong and blamed the pen,gaming,true
+154,Player who most recently spent 10 minutes on their turn and still made the worst possible move,gaming,true
+155,Last player who pulled the 'I was going easy on you' card after losing,gaming,true
+156,Player who most recently ate something off the floor after the 3-second rule expired,food,true
+157,Last player who made a recipe 'their own' by ignoring all the instructions,food,true
+158,Player who most recently called cereal a legitimate dinner,food,true
+159,Last player who finished someone else's leftovers and pretended not to know what happened,food,true
+160,Player who most recently ate snacks in bed and denied it,food,true
+161,Last player who confidently mispronounced a menu item at a restaurant,food,true
+162,Player who most recently burnt toast and ate it anyway,food,true
+163,Last player who said 'I'm not even hungry' and then ate the most,food,true
+164,Player who most recently looked in the fridge found nothing and checked again 3 minutes later,food,true
+165,Last player who checked the time and immediately forgot what it was,chaos,true
+166,Player who most recently had a full debate with a self-checkout machine,chaos,true
+167,Last player who gave an overly confident opinion on a film they watched on 1.5x speed,entertainment,true
+168,Player who most recently panic-cleaned before guests arrived and hid things in a closet,home,true
+169,Last player who said 'I'll remember that' and did not remember that,chaos,true
+170,Player who most recently fell asleep while replying to a message,chaos,true
+171,Last player who used 'I was just about to do that' as a defence,chaos,true
+172,Player who most recently opened an app forgot why closed it and reopened it,chaos,true
+173,Last player who confidently said 'I know a shortcut' and made things worse,travel,true
+174,Player who most recently took a nap that became a full sleep,chaos,true
+175,Last player who tried to parallel park and gave up,chaos,true
+176,Player who most recently called something 'basically the same thing' when it clearly wasn't,chaos,true
+177,Last player who aggressively reorganized something that was already fine,home,true
+178,Player who most recently said 'I'm almost ready' and wasn't even close,chaos,true
+179,Last player who made a bold prediction in front of witnesses and was catastrophically wrong,chaos,true
+180,Player who most recently bought something 'for the house' that was clearly just for them,home,true
+181,Last player who watched a tutorial and still couldn't figure it out,chaos,true
+182,Player who most recently said 'I'll start fresh on Monday' on a Thursday,chaos,true
+183,Last player who replied to a group chat 10 hours late as if the conversation was still live,social,true
+184,Player who most recently tried to be subtle and completely failed,social,true
+185,Last player who gave unsolicited advice that backfired immediately,social,true
+186,Player who most recently forgot a name moments after being introduced,social,true
+187,Last player who convinced themselves they'd remember something without writing it down — and didn't,chaos,true
+188,Player who most recently pretended to be busy to avoid a phone call,social,true
+189,Last player who dramatically said 'I'm going to bed' and was back 10 minutes later,chaos,true
+190,Player who most recently used 'I meant to do that' after clearly not meaning to,chaos,true
+191,Last player who held a door open for someone who was way too far away,social,true
+192,Player who most recently discovered food in their pocket they had forgotten about,chaos,true
+193,Last player who looked at the time on their phone and immediately picked it up again to check,chaos,true
+194,Player who most recently let the 'typing...' bubble appear and then said nothing,social,true
+195,Last player who planned an entire trip in their head and then didn't go,travel,true
+196,Player who most recently narrated their own actions out loud while alone,chaos,true
+197,Last player who tried to explain a meme and killed it,social,true
+198,Player who most recently spent longer choosing what to watch than actually watching anything,entertainment,true
+199,Last player who said 'let me check real quick' and disappeared for 20 minutes,chaos,true
+200,Player who most recently had strong feelings about the correct way to load a dishwasher,home,true
